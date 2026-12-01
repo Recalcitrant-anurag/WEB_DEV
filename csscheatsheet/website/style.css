@@ -1,0 +1,80 @@
+body{
+    background-color: aliceblue;
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5em;
+    margin:0;
+}
+.clr{
+    clear:both;
+}
+.container{
+    width: 80%;
+    margin:auto;
+    overflow: hidden;
+}
+#main-header{
+    background-color: coral;
+    color:white;
+}
+#my-nav{
+    background-color:bisque;
+    color: blueviolet;
+}
+#my-nav ul{
+    padding: 0;
+    list-style: none;
+}
+#my-nav li{
+    display:inline;
+}
+#my-nav a{
+    color:blueviolet;
+    text-decoration: none;
+    padding-right: 15px;
+    font-size: 18px;
+}
+#showcase{
+    background-image: url("../images/img2.jpg");
+    min-height: 200px;
+    text-align: center;
+    background-position: center right;
+    margin-bottom: 30px;
+}
+#showcase h1{
+    color: maroon;
+    font-size: 50px;
+    line-height: 1.2em;
+    padding: top 20px;;
+}
+#main{
+    float:left;
+    width:70%;
+    padding: 10px;
+    border: 2px bisque solid;
+    box-sizing: border-box;
+}
+#sidebar{
+    float:right;
+    width:30%;
+    padding: 10px;
+    border: 2px bisque solid;
+    box-sizing: border-box;
+}
+#main-footer{
+    background-color: aquamarine;
+    text-align: center;
+    color: blueviolet;
+}
+@media(max-width:600px){
+    /* only apply this media query if the width of the screen is 600px or less */
+    #main{
+        width:100%;
+        float: none;
+    }
+    #sidebar{
+        width:100%;
+        float: none;
+    }
+}
